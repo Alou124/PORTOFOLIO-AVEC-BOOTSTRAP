@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Alassane</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* HERO */
+        .hero {
+            background-image: url('image/backg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🔹 HEADER -->
+<header class="container py-3">
+    <div class="row align-items-center">
+
+        <div class="col-md-6 text-center text-md-start">
+            <img src="image/OIP.webp" class="img-fluid rounded-circle" style="width:80px;">
+        </div>
+
+        <div class="col-md-6">
+            <ul class="d-flex flex-column flex-md-row justify-content-around list-unstyled mb-0 text-center">
+                <li><a href="#home" class="btn btn-success m-1">Home</a></li>
+                <li><a href="#about" class="btn btn-success m-1">About</a></li>
+                <li><a href="#project" class="btn btn-success m-1">Project</a></li>
+                <li><a href="#contact" class="btn btn-success m-1">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+</header>
+
+<!-- 🔹 HERO -->
+<section class="hero text-center" id="home">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <h1>SALUT, JE SUIS ALASSANE SOW</h1>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Facilis quis sequi repellendus architecto.
+                </p>
+                <a href="#project" class="btn btn-success">MES REALISATIONS</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 🔹 A PROPOS -->
+<section class="container my-5" id="about">
+    <h2 class="text-center">A PROPOS DE MOI</h2>
+    <hr>
+
+    <div class="row mt-4">
+
+        <div class="col-md-6">
+            <h4>GET TO KNOW ME</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="#contact" class="btn btn-success">CONTACT</a>
+        </div>
+
+        <div class="col-md-6">
+            <h4>Mes compétences</h4>
+
+            <span class="btn btn-secondary m-1">HTML</span>
+            <span class="btn btn-secondary m-1">CSS</span>
+            <span class="btn btn-secondary m-1">JAVASCRIPT</span>
+            <span class="btn btn-secondary m-1">PYTHON</span>
+            <span class="btn btn-secondary m-1">SQL</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- 🔹 PROJETS -->
+<section class="container my-5" id="project">
+    <h2 class="text-center">Projets</h2>
+    <hr>
+
+    <!-- Projet 1 -->
+    <div class="row align-items-center my-5">
+        <div class="col-md-6">
+            <img src="image/crown-template.jpeg" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+            <h4>Projet 1</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="#" class="btn btn-success">ETUDE DE CAS</a>
+        </div>
+    </div>
+
+    <!-- Projet 2 -->
+    <div class="row align-items-center my-5">
+        <div class="col-md-6">
+            <img src="image/boreal-coffee-clone.jpeg" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+            <h4>Projet 2</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="#" class="btn btn-success">ETUDE DE CAS</a>
+        </div>
+    </div>
+
+    <!-- Projet 3 -->
+    <div class="row align-items-center my-5">
+        <div class="col-md-6">
+            <img src="image/dopefolio.jpeg" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+            <h4>Projet 3</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <a href="#" class="btn btn-success">ETUDE DE CAS</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- 🔹 CONTACT -->
+<section class="container my-5" id="contact">
+    <h2 class="text-center">Contact</h2>
+    <hr>
+
+    <form>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Mot de passe</label>
+            <input type="password" class="form-control">
+        </div>
+
+        <div class="form-check mb-3">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Se souvenir de moi</label>
+        </div>
+
+        <button class="btn btn-primary">Envoyer</button>
+    </form>
+</section>
+
+<!-- 🔹 FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+    <p>© 2026 Alassane Sow - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
